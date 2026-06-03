@@ -28,3 +28,5 @@ Open Questions
 
 Relation to our research question
 	- In this paper they find autocorrelation in stock portfolios. This means past stock price data contains information about future price movement in a predictable way when in a portfolio of similiar cap stocks. This relates to technical analysis as we use past stock price data to predict future price data. This is a hint to that being feasible.
+
+https://www.jstor.org/stable/2962126?searchText=lo%20and%20mackinlay%201988&searchUri=%2Faction%2FdoBasicSearch%3FQuery%3Dlo%2Band%2Bmackinlay%2B1988%26so%3Drel&ab_segments=0%2Fbasic_search_gsv2%2Fcontrol&refreqid=fastly-default%3A736e4db787b2ba3be85a3947da445a2d
